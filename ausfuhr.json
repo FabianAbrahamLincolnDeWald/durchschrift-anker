@@ -7086,5 +7086,30 @@
         }
       ]
     }
+  },
+  {
+    "v": 1,
+    "nr": 67,
+    "zeit": "2026-11-29T00:13:05.771Z",
+    "partei": "MCowBQYDK2VwAyEAQWEsKR1RyNWMYvzOa4INxXSRpWOFd5Na6V3nU3mex7w=",
+    "art": "beleg",
+    "thema": "anker",
+    "inhaltHash": "1b70ac5935695269fecb27c4b859b5a06c4a792818c3cb824a644d7f7bae8e5a",
+    "bezug": [],
+    "sichtbarkeit": "oeffentlich",
+    "vorher": "3154bc7055fa186fbeb715c34ba0a18371a6dcf3d715a7f80c52ade3b795c747",
+    "hash": "4b2ebd2c975d4b52ce9d082f7aabfcce485ec301db9d32ce398d4a2f344e3f88",
+    "signatur": "RzjMR82v5S9h8crYDELFJzS4ZHKKQWXoqiQmKu36HV6w10sQkyHIIISepOq5R4lpafLi7lxH0d9jVTu8YTI+AQ==",
+    "inhalt": {
+      "regel": "praefixHash = SHA-256 der ersten `zeilen` nichtleeren Zeilen, je mit \\n abgeschlossen",
+      "quellen": [
+        {
+          "quelle": "zeitband:9e0f86cd-6608-4066-ae9d-6033bf752900",
+          "zeilen": 9,
+          "praefixHash": "4edc3c9d3ab6f17eca1e728ecf6139ddce26185fc03d84c91f55509efc7ff30a",
+          "unversehrt": true
+        }
+      ]
+    }
   }
 ]
