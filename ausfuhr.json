@@ -10396,5 +10396,372 @@
         }
       ]
     }
+  },
+  {
+    "v": 1,
+    "nr": 89,
+    "zeit": "2026-12-23T00:26:28.806Z",
+    "partei": "MCowBQYDK2VwAyEAQWEsKR1RyNWMYvzOa4INxXSRpWOFd5Na6V3nU3mex7w=",
+    "art": "beleg",
+    "thema": "anker",
+    "inhaltHash": "bcf5e29773acf60dd83b1088d8b6bac1c6693b32657eea385c009057f20c8729",
+    "bezug": [],
+    "sichtbarkeit": "oeffentlich",
+    "vorher": "c5a371a1603c6d2b82119b720eb8580b7b54ef7948592b7fb20aa096941d2a3b",
+    "hash": "79e75e0d20a79e1f3c31baa0feb953e7db85d645eb5d6eeac188fd19aeda0da2",
+    "signatur": "t0m+QWEAxbtLAa+0X22ie+vIlq8hlfsEyol88GDkfHdaQOXJullVr2mwIWQS7p49cpjZQC35gRnd8e1TQeeUCw==",
+    "inhalt": {
+      "regel": "praefixHash = SHA-256 der ersten `zeilen` nichtleeren Zeilen, je mit \\n abgeschlossen",
+      "quellen": [
+        {
+          "quelle": "zeitband:05d2aa5b-743b-4ca5-9484-878b0850faf2",
+          "zeilen": 1,
+          "praefixHash": "6741f09d374dd36e129afb0dd57b41aaa1c8aa663f18ca1ce0e869fd7fc58edb",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:22eed039-f26b-4fb1-82fa-0c7da4c6c5df",
+          "zeilen": 1,
+          "praefixHash": "04e5f54e24bfc53935d41cb6f6e17410b1dd84e7809757a94fb0c762b4ca08b3",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:27624f15-0107-42fe-9639-9e8b590688a7",
+          "zeilen": 1,
+          "praefixHash": "7a7c5f5e4dfe4b451d9ac57d72ebe9b4be4e18ad9feeb125b4628a4743548f7f",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:289122fe-9134-4eab-ac9a-7f769ffc0e8e",
+          "zeilen": 3,
+          "praefixHash": "df6ac22a3305d5e704398b4cadaf3b178c0dc548a8d4e0303c0f97f7b78f1169",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:29acea71-5637-4a71-8974-d92fdd9417a7",
+          "zeilen": 1,
+          "praefixHash": "c441a1e4d4a02031220ec9ecbf0f6edb1922d42eedd3d6bb4f9ef05583815544",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:33c0bc31-1a51-4c1c-aba1-623d09f0bfcf",
+          "zeilen": 1,
+          "praefixHash": "d55b6597b596d8d2daf02cd60db93eb51c8694aec92b7202bbdbcd003e9a83f8",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:34b755d4-a159-44c1-88cf-b0949560021b",
+          "zeilen": 2,
+          "praefixHash": "336d9feaa48145cf601e7f2980c4ea76374b69b5548c62212b158eaf793fe6f2",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:3a0285a5-d3cd-41af-a2f2-32de4a4959f2",
+          "zeilen": 1,
+          "praefixHash": "8039b7ff3507498a3cc2b8b60ba442fce1f6d4cb237591f4a068ea3ed6b45444",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:3b88eee7-8edf-41e4-b348-c1f96e8b9999",
+          "zeilen": 1,
+          "praefixHash": "48b1312684e96d0da2ba683f818e97a62d1ce21b151d273fa334df507c6cf652",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:3cf8ff3d-1924-4f30-a928-02a118043d3c",
+          "zeilen": 10,
+          "praefixHash": "721d63631c2f9c18b098b5bdc6755c73d976515493dca8d356fe78fbd5ef3ffe",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:3e7e6942-4af3-4120-9ba9-fad535a26d0c",
+          "zeilen": 7,
+          "praefixHash": "202fc2c340fa0b719dfd69c9fd804044bdcb1e436f5f71b90bc0dc72ae63cef7",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:4c6dde3a-5aa9-45be-80de-445db3f5ee9b",
+          "zeilen": 5,
+          "praefixHash": "ab7b14604c7378642ae5de20e02de1358110e3cd7e1f212b6ded74e316f869d7",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:4c72a276-646f-4d74-b1f3-941acab9d308",
+          "zeilen": 3,
+          "praefixHash": "f1103c66ce4b19856a73f962e0b4be90c81eed7f504ca3f76afdf1058840b769",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:4cfe25ed-af6a-4b42-b141-80904b565124",
+          "zeilen": 1,
+          "praefixHash": "2d6fc76a515da4260563941a58beac26e242c27cdd1c7958b25e36bb549893ee",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:4d9069cf-1496-4efb-8eda-7344854841c9",
+          "zeilen": 3,
+          "praefixHash": "50ad3d45bb2d411a5b65f7b724f73f21651f2be54390dd15656191695598ce68",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:50ed5dad-c511-4a55-afb9-6a6dd12a00e8",
+          "zeilen": 3,
+          "praefixHash": "12b86d80e48a0c3224f7b8f8107164590bd95beed12ac47e9db729b5bb21baaf",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:55eeac46-cb39-4939-b04a-663748391aac",
+          "zeilen": 1,
+          "praefixHash": "c840602281c6a57ca947ab2e212023585572fb574b466924401f2fd3910f890f",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:56281e6d-cb67-4a98-a0c4-a2948fd5591f",
+          "zeilen": 25,
+          "praefixHash": "82cd655321b009f9252cd26833a626b89e76e1797712d4802b9f7dc725edffc9",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:5c659275-3298-4e34-86de-bec64def04ec",
+          "zeilen": 1,
+          "praefixHash": "0962cdfe3b34499ce0ecd76f877bc8aadf6fdbffe0ae01ff54915f11b2522e60",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:60e7c6a3-b1c7-4a44-abf1-1ce26c06beec",
+          "zeilen": 6,
+          "praefixHash": "5b8b20e335f587272118519b31ad858bbf80613e34041d370142a6aee325c161",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:617520fa-e0ea-4bdc-b17b-8606fcf94369",
+          "zeilen": 5,
+          "praefixHash": "f2b9d7d0584998e21b015aade4e264cfea6ebe62a1bf657f5be3fb7a1de0a58f",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:623bbf24-d35f-42cb-ba1e-ff8012f02de9",
+          "zeilen": 1,
+          "praefixHash": "d95366c4992c0cabf851be37da8dfb04c1b946038f802f63ca69ac4f355bfc79",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:685c9011-d64f-4d8c-bce8-06ec843bfa3c",
+          "zeilen": 1,
+          "praefixHash": "d7bb3b7bef0baf69c352a1e0b5e4828b4514ad57373e5650fd24779e91df7629",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:6952b456-4429-4308-a565-df80fb0ef9f4",
+          "zeilen": 1,
+          "praefixHash": "9cba2aa013b665baca969312885b441f4b497ed276e2ea915d6fde80cd9f5b9c",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:6a55908a-eba9-41b4-8fe1-206d21dd10ac",
+          "zeilen": 3,
+          "praefixHash": "acbf829e8f1fa25a046ec50c3520ce33f4eebf1eb660a41d9062274229f7953e",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:71c61471-6c62-4463-beb7-2fa151e8e2f2",
+          "zeilen": 4,
+          "praefixHash": "ad3fe74a78d951b1323fc65834a7e2ae438a3a86a00360d477c16b532be07fb4",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:7950853b-1f0a-4e80-838d-dffe22cc9ef1",
+          "zeilen": 1,
+          "praefixHash": "8136a91f295a249d7ea440638edc0d8a4ab7c345f7c76a3ea182b88babd42c8f",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:7bc07f3b-fcb8-4609-8dd9-f74acb655919",
+          "zeilen": 1,
+          "praefixHash": "8646d3768ff56ffdc4002878a5a0b6a47699094f25c197ad0b4060b2f68de616",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:80857561-9081-4734-a55a-c06185445357",
+          "zeilen": 1,
+          "praefixHash": "f37a7ec0a4dc3c974557b0723aa2b4ea7e48742de96faf7b28568b416c00067b",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:80e3e984-8858-4263-b50c-98f44a38ba58",
+          "zeilen": 1,
+          "praefixHash": "f8bf3fd4e7d52bee315d2829c500b54f277abec2324099274a59faea0547b814",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:84737cd8-99ca-4b9d-a4d1-1b7042c111d2",
+          "zeilen": 5,
+          "praefixHash": "9095e654d01024a638f335bb786f1d7ca24fc0f8d89c1fa7e7a785019b35e26e",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:8cd1ac91-7340-4ecc-be33-eba518605576",
+          "zeilen": 3,
+          "praefixHash": "05455585ba3b17eec1de3da8d7e5962f6a72e86f21665637def38a4fbb07963a",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:8cf80283-91b3-4803-8967-250139ca6ee0",
+          "zeilen": 1,
+          "praefixHash": "5cecb89abe4cfd87bfb948bd3cd215629d6111d239a5d62479f3795ae40b5bfe",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:957f531a-b6b4-4553-9748-ebc2374f301b",
+          "zeilen": 1,
+          "praefixHash": "81da2b0d2969a6ed9138aef75dc26fbcb8282a240a2c39cd481ad9e911209fe0",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:9d8d04d7-514e-4f32-8219-4a89a0d8a951",
+          "zeilen": 1,
+          "praefixHash": "ba718885623cbf36394106cbd362e583f853808d964a20b6cc6dbb5d77684758",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:a4017c11-0755-435a-a707-6afca266177c",
+          "zeilen": 1,
+          "praefixHash": "3259abac9b9f991dd46cb6a266a39908962a4b4115a538f01d52bdb843022adb",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:af304d2c-6158-4b5c-a823-626cd521dcc4",
+          "zeilen": 4,
+          "praefixHash": "f607f5df642f5f75431302e144ee3181871c11d0ff5eafa952d5570f81cb9f79",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:af8b348e-f7dd-4d69-b202-c229e7c117e5",
+          "zeilen": 5,
+          "praefixHash": "5c2092619808b0c84e61eb5acf9ed7a7d71968c6497b65e8e410d3c6fe58ea16",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:afbd835e-8b7b-45f6-8fab-a07106af809b",
+          "zeilen": 8,
+          "praefixHash": "0dbc4c938a5dd19561d303b924e39b3cc90d0dbe99aa12048ffa429fabb97717",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:b1c6a558-15e3-4908-9f5b-e6205a4bf8d7",
+          "zeilen": 1,
+          "praefixHash": "d55193fee0554b57ed7f32cd92422028619fcd2bd7e65fd0e600636ce92870af",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:b266bb60-f1d2-4a29-b3a5-5ca7c7ea5d8e",
+          "zeilen": 4,
+          "praefixHash": "21921146c992957500551475d8bbc51ba9a7bfb20cac6e7e013b9b2027d0a822",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:b4a27e0c-0b49-4f14-8cee-dfa2ad02b51c",
+          "zeilen": 1,
+          "praefixHash": "3d613097d75c7a7e6073a937c79ebbc893fd309a89bed3050962c6353271276c",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:c0f2242a-573f-4961-a97b-07c01b77c16c",
+          "zeilen": 8,
+          "praefixHash": "d2bf131b763c2a2f27af423a93cffbf80681cfe94a111c04af2f2f8038d64d3d",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:c4ee64d2-c798-4d23-a84b-98d9250e215e",
+          "zeilen": 6,
+          "praefixHash": "62bd4684f63598d509e644c85cf95c038d9cf419e23e7f5ea476a83334fe17bb",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:c57468fc-8722-44c7-b729-38ba95669ba3",
+          "zeilen": 1,
+          "praefixHash": "1ceca8e972444218258a3483724cbfa3d2b103ef04fa83497f32de31d2c39e8d",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:cbf845c6-7fce-4c1e-887f-9eb3066dbc9b",
+          "zeilen": 1,
+          "praefixHash": "bf5fe64bb232e6e62ce28ba202268f9e2dffb433629a30eec38ad2f9f497cb71",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:d1edc759-3f7d-456d-8b04-e1818ed8c9b5",
+          "zeilen": 4,
+          "praefixHash": "f8396b26a4cd5c4c93a54606af6c76bc3b5370dd74e1279003cd585dc7bf6810",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:d2f1a9db-71fa-4b72-a563-29b04d7b7a20",
+          "zeilen": 1,
+          "praefixHash": "1b718106a31a29282acebbec6003f393df7c8b85625f0be5b82997b1630ad3c6",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:d64f140f-7435-4ab8-85fe-bab90bcbd43a",
+          "zeilen": 8,
+          "praefixHash": "ef623d91ee64288a1af2987bc975a9c8bc61f9143d4135a64ded31ccfcd14f33",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:e786c282-238d-4dee-9010-2ff943d59a13",
+          "zeilen": 1,
+          "praefixHash": "ed0affade77c8c2d4f5d1ec77b5cd7edcff56bb84cfc1c9edd0b1b99e79184f2",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:e83e311a-13b8-4851-9bc7-c89738ff0d33",
+          "zeilen": 1,
+          "praefixHash": "3792cd4ab1a57fc7d53367f569ce2cc6390cd0a03c9d43f8db53ffde26b97c69",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:e9dfce57-9373-481e-b92c-fdcd89dc9835",
+          "zeilen": 1,
+          "praefixHash": "e8affdeb381556acd25e0271b141026613242b31fd4eb222ef37d53fc770d716",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:efe72b0c-56d6-4d69-8d2d-b4ae80e523a2",
+          "zeilen": 2,
+          "praefixHash": "97fd4cc92567ca99bc4e8603a104852503398dabdc0be4a5ebca71384fff6f11",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:f3ca4649-28a2-4702-a2cc-ce40b7b8f238",
+          "zeilen": 1,
+          "praefixHash": "dd8688c32bbbc6adbd81b614beb862a2c4140d64903456afc7bd7e956ae39097",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:f7bf8d8d-c092-4d5e-8850-a0185392b3b8",
+          "zeilen": 17,
+          "praefixHash": "28d4709a9b75c170bcbd7efe5f7613377ccbccd096490610622e84809b048681",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:f8b236f1-21c2-497e-a12c-2a48dfdb2e16",
+          "zeilen": 10,
+          "praefixHash": "5a0716d698f3361ecae5ce850aba444bbf0f6ea971fbb59726381cb1f69d9f3d",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:fc646270-700e-49e8-a4da-172700ae55a2",
+          "zeilen": 1,
+          "praefixHash": "b4e8a16b1a6d26ba7cf00a84a5ab7014d1e04161b3e7376cb6ac422b015ea708",
+          "unversehrt": true
+        },
+        {
+          "quelle": "zeitband:fcd567cc-2988-4a91-bda3-78d6145aaa6c",
+          "zeilen": 1,
+          "praefixHash": "ce3f51072cac545f4d6b56a50889c08cfb04ceba9d751892ff6f505fb5636320",
+          "unversehrt": true
+        }
+      ]
+    }
   }
 ]
